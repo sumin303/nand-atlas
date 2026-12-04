@@ -120,6 +120,7 @@
       D.description=`공개 문헌 ${D.papers.length}편의 서지·주제 분류와 근거가 확인된 연결을 탐색합니다. 원문 미검토 문헌을 별도로 표시합니다.`;
       D.checkedAt=published.publishedAt;
     }
+    window.NAND_ISPP_RC?.apply(D);
     return D;
   }
   function merge(base,storage){
